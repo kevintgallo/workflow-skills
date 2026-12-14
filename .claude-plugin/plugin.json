@@ -1,0 +1,6 @@
+{
+  "name": "workflow-skills",
+  "version": "0.2.0",
+  "description": "Project-agnostic PR review, issue, backlog and umbrella workflow skills (review-pr, recheck-pr, work-issue, work-backlog, file-umbrella, run-umbrella, review-queue, status-board).",
+  "keywords": ["pr-review", "issues", "workflow", "coordination"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kgallo-workflow",
+  "owner": { "name": "kgallo" },
+  "description": "Personal workflow skills.",
+  "plugins": [
+    {
+      "name": "workflow-skills",
+      "source": "./",
+      "description": "Project-agnostic PR review, issue, backlog and umbrella workflow skills.",
+      "category": "workflow"
+    }
+  ]
+}
